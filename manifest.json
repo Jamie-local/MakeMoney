@@ -1,0 +1,27 @@
+{
+	"name": "MakeSomeMoney",
+	"description": "MakeMoney Clone But on Github!",
+	"version": "0.6.5",
+	"manifest_version": 3,
+	"browser_specific_settings":{
+		"gecko": {
+			"id": "jqm1e@proton.me",
+			"strict_min_version": "109.0"
+		}
+	},
+	"icons": {
+		"16": "icon16.png"
+	},
+	"permissions": [
+		"storage"
+	],
+	"action": {
+		"default_title": "Make Money",
+		"default_popup": "popup.html",
+		"theme_icons": [{
+			"light": "icon16.png",
+			"dark": "icon16.png",
+			"size": 16
+		}]
+	}
+}
